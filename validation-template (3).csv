@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid records accepted; SAMPLE-0001 maps to V,24 records accepted; SAMPLE-0001 unit = V,PASS,validation-log.txt; validate.py
+T02,Missing or empty input,Empty dataset rejected; no default values inserted,Input contains no data records,PASS,validation-log.txt; empty-test.csv
+T03,Constraint violation,Unsupported sensor name rejected,Unsupported sensor: humidity,PASS,validation-log.txt; validate.py
